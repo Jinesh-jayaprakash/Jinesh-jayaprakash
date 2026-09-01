@@ -12,17 +12,16 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Undergraduate **Information Technology** student at **Hindusthan College of Engineering & Technology, Coimbatore.**
-- 🌱 Currently learning the tools & technologies needed to become a **Full-Stack Developer.**
-- 🔨 Working on personal web projects to strengthen my skills and knowledge towards **MODERN TECHNOLOGIES**.
-- 🤝 Looking to collaborate on **beginner-friendly open source projects & internships.**
-- 💬 Ask me about **Web development, Coding tips, Student life in tech, Consistent Learning.**
+- Undergraduate **Information Technology** student at **Hindusthan College of Engineering & Technology, Coimbatore.**
+- Currently learning the tools & technologies needed to become a **Full-Stack Developer.**
+- Working on projects to strengthen my skills and knowledge towards **MODERN TECHNOLOGIES**.
+- Looking for internships.**
 - 📫 Reach me at: **<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0268637b636c686b6c67716a323542656f636b6e2c616d6f">jayanjinesh07@gmail.com</a>**
-- **Fun fact:** I believe **consistency beats talent** — showing up every day matters more than being the smartest in the room.
+- I believe **consistency beats talent** — showing up every day matters more than being the smartest in the room.
 
 ---
 
-### 🛠️ Languages & Tools
+### Languages & Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -38,16 +37,15 @@
 
 ---
 
-### 📚 Currently Learning
+### Currently Learning
 
-- 🌐 Deepening my knowledge in *JavaScript & Bootstrap.*
-- 🛢️ Strengthening my *SQL & database* fundamentals.
-- 🐍 Exploring more *Python* for backend development.
-- 🔧 Learning how to build and deploy *real-world projects.*
+- Deepening my knowledge in Python.
+- Strengthening my *SQL & database* fundamentals.
+- Learning how to build and deploy *real-world projects.*
 
 ---
 
-### 🌐 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://github.com/Jinesh-jayaprakash" target="_blank">
@@ -69,6 +67,3 @@
 ---
 
 
-<p align="center">
-  ⭐ If you find my work helpful, consider giving a star to my repositories!
-</p>
