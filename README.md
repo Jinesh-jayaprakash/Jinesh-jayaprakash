@@ -1,5 +1,5 @@
-<h1 align="center">Hey there 🙌, I'm Jinesh</h1>
-<h3 align="center">💻 Information Technology Student | Web Developer in Progress | Building from India 🇮🇳</h3>
+<h1 align="center">Hey there, I'm Jinesh Jayaprakash</h1>
+<h3 align="center">💻 Information Technology Student | Aspiring Software Engineer| Building from India 🇮🇳</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Jinesh-jayaprakash&label=Profile%20views&color=0e75b6&style=flat" alt="Jinesh-jayaprakash" />
